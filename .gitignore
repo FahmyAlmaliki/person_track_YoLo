@@ -1,0 +1,62 @@
+# .gitignore untuk Project Deteksi Objek dan Orang
+
+# Model files
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Output files
+output.mp4
+output.jpg
+screenshot_*.jpg
+hasil_*.jpg
+hasil_*.mp4
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test files
+test_*.jpg
+test_*.mp4
+test_*.png
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (jika ada dataset)
+dataset/
+data/
+images/
+videos/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
